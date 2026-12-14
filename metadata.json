@@ -1,0 +1,6 @@
+{
+  "name": "MoodBirds English",
+  "description": "An Angry Birds style classroom game helping young students learn the English emotion words scared, angry, and happy through listening, slingshot play, read-aloud practice, and a class leaderboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
